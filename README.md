@@ -59,6 +59,12 @@ La aplicación utiliza la paleta de colores oficial de Nerdearla:
 - **Acentos**: Amarillo (#FFD700), Verde (#00C851), Rojo (#FF4444)
 - **Interfaz**: Diseño moderno y minimalista
 
+## 🤖 Prompts de Amazon Q Utilizados
+<img width="1220" height="517" alt="image" src="https://github.com/user-attachments/assets/9bf3b8b2-427e-4e37-801b-725e077abcb7" />
+<img width="1213" height="640" alt="image" src="https://github.com/user-attachments/assets/8044fbeb-b010-41d2-bfd8-410f70381838" />
+<img width="1211" height="748" alt="image" src="https://github.com/user-attachments/assets/31e36e72-80a4-4b79-8e4b-9fd00a216b79" />
+
 ---
+
 
 *Desarrollado con ❤️ para Nerdearla 2025*
